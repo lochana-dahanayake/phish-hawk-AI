@@ -1,5 +1,9 @@
 # Phish-Hawk AI
 
+> [!IMPORTANT]
+> **This engine now lives in [phish-hawk](https://github.com/lochana-dahanayake/phish-hawk/tree/main/engine)**, together with the web app that uses it.
+> The history was moved along with it. This repository is archived and no longer updated.
+
 The detection engine behind [Phish-Hawk](https://github.com/lochana-dahanayake/phish-hawk-v2). Give it an email and it returns
 a verdict, a 0–100 risk score, and the evidence for it, including where in the message each suspicious phrase is.
 
